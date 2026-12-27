@@ -1,0 +1,5 @@
+version = 4
+
+[[package]]
+name = "markdown-memory-curator-rs"
+version = "0.1.0"

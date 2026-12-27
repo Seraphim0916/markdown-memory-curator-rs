@@ -1,0 +1,8 @@
+[package]
+name = "markdown-memory-curator-rs"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Review and apply duplicate removals in Markdown vaults"
+
+[dependencies]
